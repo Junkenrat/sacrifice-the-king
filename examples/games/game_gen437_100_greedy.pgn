@@ -1,0 +1,10 @@
+[Event "Random self-play"]
+[Site "Local"]
+[Date "2026.12.14"]
+[Round "1"]
+[White "Greedy"]
+[Black "new_model (gen 437)"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Rb1 a5 3. Ra1 a4 4. Nxa4 Rxa4 5. Rb1 Rxa2 6. Ra1 Rxb2 7. Bxb2 b6
+8. Bxg7 Bxg7 9. Ra2 b5 10. Qc1 b4 11. Qb2 b3 12. Qxg7 bxc2 13. Qxh8 c1=Q# 0-1

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-labelledby="title description">
+  <title id="title">Доля побед против Greedy</title>
+  <desc id="description">На 50 партиях в каждом режиме. Поколение 1500 — 18% за один полуход и 88% с ответами. Поколение 1550 — 22% и 68% соответственно.</desc>
+  <rect width="880" height="320" rx="14" fill="#f3f6f5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#162e32">
+    <text x="32" y="42" font-size="24" font-weight="bold">Доля побед против Greedy</text>
+    <text x="846" y="41" font-size="17" text-anchor="end" fill="#455e63">50 партий в каждом режиме</text>
+    <rect x="32" y="65" width="15" height="15" rx="3" fill="#6a7d96"/>
+    <text x="57" y="79" font-size="17">Один полуход</text>
+    <rect x="209" y="65" width="15" height="15" rx="3" fill="#007461"/>
+    <text x="234" y="79" font-size="17">С проверкой тактических ответов</text>
+    <path d="M201 103V270 M351 103V270 M501 103V270 M651 103V270 M801 103V270" stroke="#cfdbd9"/>
+    <g font-size="16" fill="#455e63" text-anchor="middle">
+      <text x="201" y="297">0%</text><text x="351" y="297">25%</text>
+      <text x="501" y="297">50%</text><text x="651" y="297">75%</text>
+      <text x="801" y="297">100%</text>
+    </g>
+    <g font-size="19" font-weight="bold">
+      <text x="32" y="147">Поколение 1500</text>
+      <text x="32" y="239">Поколение 1550</text>
+      <rect x="201" y="108" width="108" height="26" rx="3" fill="#6a7d96"/>
+      <rect x="201" y="142" width="528" height="26" rx="3" fill="#007461"/>
+      <rect x="201" y="200" width="132" height="26" rx="3" fill="#6a7d96"/>
+      <rect x="201" y="234" width="408" height="26" rx="3" fill="#007461"/>
+      <text x="319" y="128">18%</text><text x="739" y="162">88%</text>
+      <text x="343" y="220">22%</text><text x="619" y="254">68%</text>
+    </g>
+  </g>
+</svg>

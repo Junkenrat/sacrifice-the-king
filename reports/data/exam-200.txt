@@ -1,0 +1,24 @@
+Using device: cpu
+Checkpoint: examples/weights/gen200.pt | Generation: 200 | Seed: 42000
+Greedy (50 games)
+  W/L/D/limit: 5/29/11/5 | Win rate: 10.0%
+  Led by 3+: 20 | Converted: 2/20 (10.0%)
+  Mean material after move 30: -12.57 (n=47)
+  Mean material after move 60: -11.76 (n=38)
+  Mates before move 20: 3 (W/L: 3/0)
+Greedy excluding early mates (47 games)
+  W/L/D/limit: 2/29/11/5 | Win rate: 4.3%
+  Led by 3+: 20 | Converted: 2/20 (10.0%)
+  Mean material after move 30: -12.57 (n=47)
+  Mean material after move 60: -11.76 (n=38)
+Random (50 games)
+  W/L/D/limit: 41/0/7/2 | Win rate: 82.0%
+  Led by 3+: 47 | Converted: 38/47 (80.9%)
+  Mean material after move 30: +11.45 (n=38)
+  Mean material after move 60: +17.11 (n=19)
+  Mates before move 20: 7 (W/L: 7/0)
+Random excluding early mates (43 games)
+  W/L/D/limit: 34/0/7/2 | Win rate: 79.1%
+  Led by 3+: 42 | Converted: 33/42 (78.6%)
+  Mean material after move 30: +11.45 (n=38)
+  Mean material after move 60: +17.11 (n=19)

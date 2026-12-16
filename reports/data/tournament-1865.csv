@@ -1,0 +1,253 @@
+opening,white,black,result,reason,plies
+Italian,1500,1300,1/2-1/2,threefold,69
+Italian,1550,1300,1-0,checkmate,133
+Italian,1300,1550,0-1,checkmate,146
+Italian,1300,1600,0-1,checkmate,68
+Italian,1600,1300,1/2-1/2,threefold,90
+Italian,1300,1500,0-1,checkmate,224
+Italian,1300,1700,1/2-1/2,threefold,96
+Italian,1700,1300,1/2-1/2,threefold,115
+Italian,1300,1800,0-1,checkmate,72
+Italian,1865,1300,0-1,checkmate,92
+Italian,1300,1865,0-1,checkmate,112
+Italian,1800,1300,1-0,checkmate,213
+Italian,1550,1500,1/2-1/2,threefold,72
+Italian,1500,1550,1/2-1/2,fifty_moves,219
+Italian,1500,1600,1/2-1/2,threefold,207
+Italian,1600,1500,1/2-1/2,threefold,188
+Italian,1500,1700,1/2-1/2,threefold,149
+Italian,1700,1500,1/2-1/2,threefold,204
+Italian,1500,1800,1/2-1/2,threefold,123
+Italian,1500,1865,0-1,checkmate,140
+Italian,1800,1500,1-0,checkmate,149
+Italian,1865,1500,1-0,checkmate,113
+Italian,1600,1550,1/2-1/2,threefold,81
+Italian,1550,1600,1-0,checkmate,119
+Italian,1550,1700,0-1,checkmate,88
+Italian,1800,1550,1-0,checkmate,55
+Italian,1700,1550,1/2-1/2,threefold,210
+Italian,1865,1550,1/2-1/2,threefold,109
+Italian,1550,1800,1/2-1/2,threefold,217
+Italian,1550,1865,1-0,checkmate,155
+Italian,1700,1600,1-0,checkmate,113
+Italian,1600,1800,1/2-1/2,threefold,113
+Italian,1600,1865,1/2-1/2,threefold,59
+Italian,1700,1800,1/2-1/2,threefold,29
+Italian,1600,1700,1/2-1/2,threefold,229
+Italian,1800,1600,1/2-1/2,threefold,184
+Italian,1865,1700,1/2-1/2,threefold,31
+Italian,1700,1865,1-0,checkmate,73
+Italian,1865,1600,1/2-1/2,threefold,160
+Italian,1800,1700,1-0,checkmate,121
+Italian,1800,1865,1/2-1/2,threefold,94
+Italian,1865,1800,0-1,checkmate,74
+Sicilian,1500,1300,1/2-1/2,threefold,59
+Sicilian,1300,1550,0-1,checkmate,124
+Sicilian,1550,1300,1-0,checkmate,149
+Sicilian,1300,1500,1-0,checkmate,251
+Sicilian,1300,1600,1/2-1/2,fifty_moves,213
+Sicilian,1600,1300,1/2-1/2,threefold,144
+Sicilian,1700,1300,1-0,checkmate,97
+Sicilian,1300,1800,1-0,checkmate,81
+Sicilian,1800,1300,1/2-1/2,threefold,188
+Sicilian,1300,1865,0-1,checkmate,82
+Sicilian,1865,1300,1/2-1/2,threefold,88
+Sicilian,1300,1700,0-1,checkmate,166
+Sicilian,1500,1550,1/2-1/2,threefold,144
+Sicilian,1500,1600,0-1,checkmate,100
+Sicilian,1700,1500,1/2-1/2,threefold,65
+Sicilian,1600,1500,1/2-1/2,threefold,166
+Sicilian,1550,1500,0-1,checkmate,240
+Sicilian,1800,1500,1-0,checkmate,83
+Sicilian,1500,1700,0-1,checkmate,186
+Sicilian,1500,1800,1/2-1/2,threefold,145
+Sicilian,1500,1865,0-1,checkmate,76
+Sicilian,1865,1500,1-0,checkmate,149
+Sicilian,1550,1600,1/2-1/2,threefold,135
+Sicilian,1550,1700,1/2-1/2,threefold,84
+Sicilian,1700,1550,1/2-1/2,threefold,138
+Sicilian,1800,1550,1/2-1/2,threefold,134
+Sicilian,1600,1550,1/2-1/2,threefold,196
+Sicilian,1550,1800,0-1,checkmate,122
+Sicilian,1700,1600,1/2-1/2,threefold,57
+Sicilian,1865,1550,0-1,checkmate,96
+Sicilian,1550,1865,0-1,checkmate,198
+Sicilian,1600,1700,1/2-1/2,threefold,115
+Sicilian,1600,1800,1/2-1/2,threefold,57
+Sicilian,1865,1600,1/2-1/2,threefold,66
+Sicilian,1700,1800,1-0,checkmate,117
+Sicilian,1800,1600,1-0,checkmate,189
+Sicilian,1865,1700,1/2-1/2,threefold,67
+Sicilian,1700,1865,0-1,checkmate,140
+Sicilian,1800,1700,1/2-1/2,threefold,151
+Sicilian,1600,1865,0-1,checkmate,226
+French,1300,1500,1/2-1/2,threefold,71
+Sicilian,1865,1800,1/2-1/2,threefold,71
+Sicilian,1800,1865,1-0,checkmate,89
+French,1300,1600,1-0,checkmate,49
+French,1300,1550,1/2-1/2,threefold,62
+French,1550,1300,1/2-1/2,threefold,90
+French,1700,1300,1/2-1/2,threefold,50
+French,1500,1300,1/2-1/2,threefold,202
+French,1600,1300,1/2-1/2,threefold,155
+French,1800,1300,1-0,checkmate,95
+French,1300,1800,0-1,checkmate,90
+French,1300,1700,0-1,checkmate,182
+French,1865,1300,1-0,checkmate,91
+French,1300,1865,1-0,checkmate,91
+French,1550,1500,1-0,checkmate,79
+French,1500,1550,1/2-1/2,threefold,153
+French,1700,1500,1-0,checkmate,93
+French,1500,1800,0-1,checkmate,46
+French,1500,1600,1/2-1/2,threefold,179
+French,1500,1700,0-1,checkmate,144
+French,1600,1500,1-0,checkmate,195
+French,1800,1500,1-0,checkmate,143
+French,1500,1865,0-1,checkmate,100
+French,1865,1500,1-0,checkmate,185
+French,1600,1550,1/2-1/2,threefold,158
+French,1550,1700,1/2-1/2,threefold,115
+French,1700,1550,1/2-1/2,fifty_moves,222
+French,1550,1600,1/2-1/2,threefold,191
+French,1550,1800,1-0,checkmate,103
+French,1865,1550,1/2-1/2,threefold,50
+French,1700,1600,1-0,checkmate,55
+French,1800,1550,0-1,checkmate,138
+French,1600,1700,1-0,checkmate,107
+French,1600,1800,1/2-1/2,threefold,79
+French,1600,1865,1/2-1/2,threefold,29
+French,1550,1865,1-0,checkmate,253
+French,1800,1600,1-0,checkmate,137
+French,1865,1600,1-0,checkmate,143
+French,1800,1700,0-1,checkmate,100
+French,1700,1800,1/2-1/2,fifty_moves,262
+French,1865,1700,1/2-1/2,threefold,81
+French,1700,1865,1/2-1/2,threefold,131
+Queens Gambit,1300,1500,0-1,checkmate,46
+French,1800,1865,1-0,checkmate,113
+Queens Gambit,1550,1300,1-0,checkmate,33
+French,1865,1800,1/2-1/2,threefold,175
+Queens Gambit,1300,1550,1/2-1/2,threefold,193
+Queens Gambit,1500,1300,1/2-1/2,threefold,155
+Queens Gambit,1700,1300,1-0,checkmate,87
+Queens Gambit,1600,1300,1/2-1/2,threefold,93
+Queens Gambit,1300,1700,1/2-1/2,threefold,155
+Queens Gambit,1300,1600,0-1,checkmate,220
+Queens Gambit,1300,1800,0-1,checkmate,82
+Queens Gambit,1800,1300,1-0,checkmate,113
+Queens Gambit,1865,1300,0-1,checkmate,80
+Queens Gambit,1500,1550,1/2-1/2,threefold,103
+Queens Gambit,1300,1865,0-1,checkmate,192
+Queens Gambit,1600,1500,1-0,checkmate,75
+Queens Gambit,1500,1600,1/2-1/2,threefold,163
+Queens Gambit,1500,1700,1-0,checkmate,41
+Queens Gambit,1550,1500,1/2-1/2,threefold,150
+Queens Gambit,1700,1500,1-0,checkmate,73
+Queens Gambit,1800,1500,1-0,checkmate,99
+Queens Gambit,1500,1865,1/2-1/2,threefold,233
+Queens Gambit,1550,1600,0-1,checkmate,64
+Queens Gambit,1865,1500,1-0,checkmate,123
+Queens Gambit,1500,1800,1/2-1/2,threefold,231
+Queens Gambit,1700,1550,1-0,checkmate,107
+Queens Gambit,1550,1700,1/2-1/2,threefold,138
+Queens Gambit,1600,1550,1/2-1/2,threefold,240
+Queens Gambit,1800,1550,0-1,checkmate,154
+Queens Gambit,1550,1865,0-1,checkmate,166
+Queens Gambit,1550,1800,1/2-1/2,threefold,251
+Queens Gambit,1865,1550,1/2-1/2,threefold,103
+Queens Gambit,1800,1600,1-0,checkmate,51
+Queens Gambit,1600,1800,1/2-1/2,threefold,107
+Queens Gambit,1600,1700,0-1,checkmate,156
+Queens Gambit,1700,1800,1/2-1/2,threefold,33
+Queens Gambit,1700,1600,1/2-1/2,threefold,193
+Queens Gambit,1865,1600,0-1,checkmate,130
+Queens Gambit,1865,1700,1-0,checkmate,59
+Queens Gambit,1800,1700,1/2-1/2,threefold,167
+Queens Gambit,1600,1865,*,limit,300
+Queens Gambit,1700,1865,0-1,checkmate,170
+Kings Indian,1500,1300,1/2-1/2,threefold,76
+Queens Gambit,1865,1800,0-1,checkmate,182
+Kings Indian,1300,1500,1/2-1/2,threefold,129
+Kings Indian,1550,1300,0-1,checkmate,126
+Kings Indian,1300,1550,1/2-1/2,threefold,112
+Queens Gambit,1800,1865,*,limit,300
+Kings Indian,1300,1600,1-0,checkmate,147
+Kings Indian,1600,1300,1/2-1/2,threefold,89
+Kings Indian,1300,1700,0-1,checkmate,96
+Kings Indian,1700,1300,1/2-1/2,threefold,144
+Kings Indian,1300,1865,0-1,checkmate,90
+Kings Indian,1800,1300,1-0,checkmate,121
+Kings Indian,1300,1800,0-1,checkmate,202
+Kings Indian,1550,1500,1/2-1/2,threefold,73
+Kings Indian,1500,1550,1/2-1/2,threefold,93
+Kings Indian,1865,1300,1-0,checkmate,141
+Kings Indian,1500,1700,1-0,checkmate,87
+Kings Indian,1600,1500,1/2-1/2,threefold,122
+Kings Indian,1700,1500,1-0,checkmate,141
+Kings Indian,1500,1600,1-0,checkmate,175
+Kings Indian,1500,1800,1/2-1/2,threefold,103
+Kings Indian,1500,1865,0-1,checkmate,98
+Kings Indian,1865,1500,1/2-1/2,threefold,114
+Kings Indian,1600,1550,1/2-1/2,threefold,53
+Kings Indian,1800,1500,1-0,checkmate,189
+Kings Indian,1550,1600,0-1,checkmate,198
+Kings Indian,1700,1550,1/2-1/2,threefold,83
+Kings Indian,1550,1700,0-1,checkmate,136
+Kings Indian,1550,1865,1-0,checkmate,81
+Kings Indian,1550,1800,0-1,checkmate,144
+Kings Indian,1600,1700,1/2-1/2,threefold,45
+Kings Indian,1800,1550,1-0,checkmate,141
+Kings Indian,1865,1550,1-0,checkmate,173
+Kings Indian,1700,1600,1/2-1/2,threefold,126
+Kings Indian,1600,1800,1/2-1/2,threefold,99
+Kings Indian,1800,1600,1-0,checkmate,161
+Kings Indian,1865,1600,1/2-1/2,threefold,71
+Kings Indian,1600,1865,1/2-1/2,threefold,101
+Kings Indian,1865,1700,1-0,checkmate,69
+Kings Indian,1800,1700,1/2-1/2,threefold,166
+Kings Indian,1800,1865,1/2-1/2,threefold,77
+Kings Indian,1700,1800,1-0,checkmate,283
+English,1500,1300,1/2-1/2,threefold,46
+Kings Indian,1865,1800,1-0,checkmate,135
+Kings Indian,1700,1865,*,limit,300
+English,1300,1550,0-1,checkmate,156
+English,1600,1300,1/2-1/2,threefold,39
+English,1300,1500,1/2-1/2,threefold,255
+English,1300,1600,0-1,checkmate,64
+English,1550,1300,0-1,checkmate,142
+English,1700,1300,1-0,checkmate,113
+English,1300,1865,1-0,checkmate,45
+English,1300,1800,1/2-1/2,threefold,117
+English,1300,1700,0-1,checkmate,164
+English,1800,1300,1-0,checkmate,103
+English,1865,1300,1/2-1/2,threefold,247
+English,1500,1550,0-1,checkmate,180
+English,1550,1500,1/2-1/2,threefold,185
+English,1500,1600,1/2-1/2,threefold,143
+English,1600,1500,1/2-1/2,threefold,98
+English,1500,1700,1/2-1/2,threefold,121
+English,1700,1500,0-1,checkmate,80
+English,1500,1800,1/2-1/2,threefold,142
+English,1800,1500,1-0,checkmate,79
+English,1865,1500,1-0,checkmate,119
+English,1500,1865,0-1,checkmate,146
+English,1600,1550,1-0,checkmate,103
+English,1550,1700,1-0,checkmate,67
+English,1700,1550,1/2-1/2,threefold,95
+English,1550,1600,0-1,checkmate,130
+English,1865,1550,0-1,checkmate,94
+English,1550,1800,1/2-1/2,threefold,199
+English,1600,1700,1/2-1/2,threefold,59
+English,1800,1550,1/2-1/2,threefold,230
+English,1550,1865,1/2-1/2,threefold,269
+English,1800,1600,1-0,checkmate,91
+English,1700,1600,1-0,checkmate,153
+English,1600,1865,0-1,checkmate,138
+English,1865,1600,1/2-1/2,threefold,99
+English,1600,1800,1/2-1/2,threefold,245
+English,1700,1865,0-1,checkmate,140
+English,1800,1865,1/2-1/2,threefold,41
+English,1800,1700,1-0,checkmate,183
+English,1865,1700,1/2-1/2,threefold,69
+English,1700,1800,*,limit,300
+English,1865,1800,1-0,checkmate,139

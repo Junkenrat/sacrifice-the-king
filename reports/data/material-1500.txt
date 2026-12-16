@@ -1,0 +1,41 @@
+Scores from White's perspective. Delta relative to starting position.
+Removed piece         White to move     Delta  Black to move     Delta
+Starting position           -0.0421   +0.0000        -0.0786   +0.0000
+black rook a8               +0.1473   +0.1894        +0.1167   +0.1953
+black knight b8             +0.0541   +0.0962        +0.0249   +0.1035
+black bishop c8             +0.0571   +0.0993        +0.0278   +0.1064
+black queen d8              +0.0950   +0.1371        +0.0625   +0.1411
+black bishop f8             +0.0554   +0.0975        +0.0286   +0.1072
+black knight g8             +0.0814   +0.1236        +0.0462   +0.1248
+black rook h8               +0.0170   +0.0591        +0.0219   +0.1005
+black pawn a7               +0.0715   +0.1136        +0.0306   +0.1092
+black pawn b7               +0.0296   +0.0717        +0.0009   +0.0795
+black pawn c7               -0.0108   +0.0313        -0.0373   +0.0413
+black pawn d7               +0.0363   +0.0784        +0.0031   +0.0817
+black pawn e7               +0.0487   +0.0908        +0.0097   +0.0883
+black pawn f7               +0.0771   +0.1192        +0.0423   +0.1209
+black pawn g7               +0.0850   +0.1272        +0.0431   +0.1217
+black pawn h7               +0.0530   +0.0951        +0.0105   +0.0891
+white rook a1               -0.1411   -0.0989        -0.1524   -0.0738
+white knight b1             -0.1929   -0.1507        -0.2303   -0.1517
+white bishop c1             -0.1790   -0.1369        -0.2293   -0.1507
+white queen d1              -0.2003   -0.1582        -0.2391   -0.1605
+white bishop f1             -0.1768   -0.1347        -0.2163   -0.1377
+white knight g1             -0.1537   -0.1116        -0.1899   -0.1113
+white rook h1               -0.0976   -0.0555        -0.1191   -0.0405
+white pawn a2               -0.2240   -0.1819        -0.2600   -0.1814
+white pawn b2               -0.2275   -0.1853        -0.2701   -0.1915
+white pawn c2               -0.1752   -0.1331        -0.2989   -0.2203
+white pawn d2               -0.3741   -0.3320        -0.5658   -0.4872
+white pawn e2               -0.1676   -0.1255        -0.2409   -0.1623
+white pawn f2               -0.1717   -0.1296        -0.3568   -0.2782
+white pawn g2               -0.3136   -0.2715        -0.4926   -0.4140
+white pawn h2               -0.1007   -0.0586        -0.1570   -0.0784
+
+Games: 1000 | Removals: 14909
+Piece        Count        Mean     Pawns    Positive
+pawn          8027    0.090546      1.00       95.1%
+knight        1937    0.082023      0.91       92.6%
+bishop        1918    0.087231      0.96       93.0%
+rook          2124    0.110366      1.22       91.0%
+queen          903    0.167056      1.84       94.8%

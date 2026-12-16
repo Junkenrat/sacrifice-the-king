@@ -1,0 +1,32 @@
+# Python and local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+# Editor and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Training outputs. Only the small, reviewed examples are included.
+/models/
+/games/
+*.pt
+*.pt.tmp
+*.pth
+*.pgn
+*.log
+!/examples/weights/gen200.pt
+!/examples/weights/gen1500.pt
+!/examples/weights/gen1550.pt
+!/examples/games/game_gen1500_97_greedy.pgn
+!/examples/games/game_gen1548_97_greedy.pgn
+!/examples/games/game_gen437_98_greedy.pgn
+!/examples/games/game_gen437_100_greedy.pgn

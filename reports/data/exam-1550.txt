@@ -1,0 +1,24 @@
+Using device: cpu
+Checkpoint: examples/weights/gen1550.pt | Generation: 1550 | Seed: 42000
+Greedy (50 games)
+  W/L/D/limit: 34/1/15/0 | Win rate: 68.0%
+  Led by 3+: 46 | Converted: 31/46 (67.4%)
+  Mean material after move 30: +10.02 (n=44)
+  Mean material after move 60: +13.23 (n=22)
+  Mates before move 20: 1 (W/L: 1/0)
+Greedy excluding early mates (49 games)
+  W/L/D/limit: 33/1/15/0 | Win rate: 67.3%
+  Led by 3+: 46 | Converted: 31/46 (67.4%)
+  Mean material after move 30: +10.02 (n=44)
+  Mean material after move 60: +13.23 (n=22)
+Random (50 games)
+  W/L/D/limit: 49/0/1/0 | Win rate: 98.0%
+  Led by 3+: 48 | Converted: 47/48 (97.9%)
+  Mean material after move 30: +20.86 (n=35)
+  Mean material after move 60: +27.50 (n=4)
+  Mates before move 20: 2 (W/L: 2/0)
+Random excluding early mates (48 games)
+  W/L/D/limit: 47/0/1/0 | Win rate: 97.9%
+  Led by 3+: 48 | Converted: 47/48 (97.9%)
+  Mean material after move 30: +20.86 (n=35)
+  Mean material after move 60: +27.50 (n=4)

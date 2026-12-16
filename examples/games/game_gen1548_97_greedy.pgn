@@ -1,0 +1,18 @@
+[Event "Random self-play"]
+[Site "Local"]
+[Date "2026.12.15"]
+[Round "1"]
+[White "new_model (gen 1548)"]
+[Black "Greedy"]
+[Result "1-0"]
+
+1. h4 e5 2. Rh2 Qxh4 3. Rxh4 f6 4. d3 Be7 5. Rh2 Bd6 6. Nd2 Ba3 7. bxa3 c6 8.
+Nb1 g6 9. e4 d6 10. Rh1 Kf8 11. Rh2 Bh3 12. Nxh3 b5 13. Kd2 h5 14. Ke1 Ke7 15.
+f4 exf4 16. Nd2 a5 17. c4 bxc4 18. dxc4 a4 19. Rh1 Ra7 20. Nf2 Ra6 21. Nh3 Nh6
+22. Ng1 Kf7 23. Nh3 c5 24. Nf2 Re8 25. Nd3 Rxe4+ 26. Nxe4 Ra5 27. Nd2 Nf5 28.
+Nb2 Ne7 29. Rh3 d5 30. cxd5 Nxd5 31. Rh1 f5 32. Nf3 Ke7 33. Ke2 Nd7 34. Rh3 Ke8
+35. Kf2 Ke7 36. Ke2 Ke8 37. Rh1 N5b6 38. Ke1 Kf7 39. g4 fxg4 40. Ng5+ Ke7 41.
+Rg1 Nf8 42. Rh1 f3 43. Nxa4 Rxa4 44. Be3 Rxa3 45. Rc1 Rxe3+ 46. Kd2 Rb3 47.
+axb3 Na4 48. bxa4 Kd6 49. a5 Nd7 50. a6 h4 51. Nxf3 gxf3 52. a7 g5 53. a8=Q Nb8
+54. Kc3+ Ke6 55. Kc4 Nd7 56. Qg8+ Ke5 57. Qg7+ Nf6 58. Qe1+ Kf5 59. Qd1 Ng8 60.
+Qdd7+ Kf4 61. Qe6 Kg3 62. Rxh4 Kxh4 63. Qh3# 1-0
